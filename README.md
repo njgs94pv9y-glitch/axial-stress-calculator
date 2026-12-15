@@ -1,2 +1,26 @@
-# axial-stress-calculator
-Axial stress, strain, and FoS calculator in Python
+# حاسبة الإجهاد المحوري والاستطالة ومعامل الأمان (Axial Stress & FoS Calculator)
+
+برنامج بلغة Python لحساب مساحة المقطع العرضي، الإجهاد المحوري (Axial Stress)، الانفعال (Strain)، الاستطالة (Elongation)، ومعامل الأمان (Factor of Safety) لقضيب دائري معرض لقوة شد محورية.
+
+## المعادلات المستخدمة
+- مساحة المقطع الدائري: $A = \frac{\pi}{4} d^2$
+- الإجهاد المحوري: $\sigma = \frac{F}{A}$
+- الانفعال: $\varepsilon = \frac{\sigma}{E}$
+- الاستطالة: $\Delta L = \varepsilon \cdot L$
+- معامل الأمان: $\text{FoS} = \frac{\sigma_y}{\sigma}$
+
+## مثال تشغيل (المدخلات والمخرجات)
+
+### المدخلات:
+- قوة الشد المحورية ($F$): `50000` N
+- قطر القضيب الدائري ($d$): `20` mm
+- الطول الأصلي للقضيب ($L$): `500` mm
+- معامل المرونة ($E$): `200` GPa
+- مقاومة الخضوع ($\sigma_y$): `250` MPa
+
+### المخرجات المتوقعة:
+- مساحة المقطع العرضي: `314.16 mm²`
+- الإجهاد المحوري (Axial Stress): `159.15 MPa`
+- الانفعال (Strain): `0.000796`
+- الاستطالة (Elongation): `0.3979 mm`
+- معامل الأمان (Factor of Safety): `1.57`
